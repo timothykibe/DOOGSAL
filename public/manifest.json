@@ -1,0 +1,60 @@
+{
+  "name": "Rigel Smart POS - Mobile Payment System",
+  "short_name": "Smart POS",
+  "description": "Fast, secure, and reliable mobile payment processing system for DOOGSAL Enterprise",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#FF8C42",
+  "background_color": "#FDF8F5",
+  "icons": [
+    {
+      "src": "/smart-pos-icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "/smart-pos-icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["business", "finance"],
+  "screenshots": [
+    {
+      "src": "/smart-pos-icon.jpg",
+      "sizes": "540x720",
+      "type": "image/jpeg",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "New Sale",
+      "short_name": "Sale",
+      "description": "Start a new payment transaction",
+      "url": "/?action=sale",
+      "icons": [
+        {
+          "src": "/smart-pos-icon.jpg",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "View Transactions",
+      "short_name": "History",
+      "description": "View transaction history",
+      "url": "/?action=transactions",
+      "icons": [
+        {
+          "src": "/smart-pos-icon.jpg",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
